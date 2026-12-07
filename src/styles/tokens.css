@@ -1,0 +1,25 @@
+:root {
+  /* Colors */
+  --color-bg: #FAFAF7;
+  --color-surface: #EFEDE7;
+  --color-card: #FFFFFF;
+  --color-border: #E4E2DC;
+  --color-border-strong: #B9B6AD;
+  --color-text: #1A1A1A;
+  --color-text-secondary: #4A4A46;
+  --color-text-muted: #6B6B66;
+  --color-accent: #1F4D3A;
+  --color-accent-hover: #17392B;
+
+  /* Typography */
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+
+  /* Radii */
+  --radius-sm: 5px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-card: 12px;
+  --radius-full: 50%;
+}
