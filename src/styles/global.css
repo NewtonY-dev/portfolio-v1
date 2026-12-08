@@ -48,6 +48,12 @@ button:focus-visible {
   gap: 72px;
 }
 
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: inherit;
+}
+
 /* Tap-friendly links on mobile */
 .lk {
   display: inline-block;
@@ -127,11 +133,6 @@ button:focus-visible {
   font-weight: 500;
   color: var(--color-accent);
   text-decoration: none;
-}
-
-.header__resume:hover {
-  background: var(--color-accent);
-  color: var(--color-bg);
 }
 
 /* Sections */
