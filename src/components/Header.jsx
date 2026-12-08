@@ -16,7 +16,7 @@ export function Header({ profile }) {
       <nav className="social-nav" aria-label="Social links">
         {socialLinks.map((link) => (
           <a
-            key={link.label}
+            key={link.id}
             className="lk"
             href={link.href}
             {...getExternalLinkProps(link.href)}

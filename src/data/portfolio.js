@@ -4,11 +4,11 @@ export const portfolioData = {
     tagline: '[One line on what you build and what you care about]',
     photoLabel: 'Your photo',
     socialLinks: [
-      { label: 'GitHub ↗', href: '#' },
-      { label: 'X ↗', href: '#' },
-      { label: 'LinkedIn ↗', href: '#' },
-      { label: 'Email ↗', href: '#' },
-      { label: 'Telegram ↗', href: '#' },
+      { id: 'github', label: 'GitHub ↗', href: '#' },
+      { id: 'x', label: 'X ↗', href: '#' },
+      { id: 'linkedin', label: 'LinkedIn ↗', href: '#' },
+      { id: 'email', label: 'Email ↗', href: '#' },
+      { id: 'telegram', label: 'Telegram ↗', href: '#' },
     ],
     channels: {
       prefix: 'I also run a ',
@@ -120,12 +120,5 @@ export const portfolioData = {
     subtitle: "Tell me about it. Drop me a line and I'll get back to you.",
     emailLabel: '[your@email.com] ↗',
     emailHref: 'mailto:your@email.com',
-    socialLinks: [
-      { label: 'GitHub ↗', href: '#' },
-      { label: 'X ↗', href: '#' },
-      { label: 'LinkedIn ↗', href: '#' },
-      { label: 'Telegram ↗', href: '#' },
-    ],
-    copyright: '© 2026 [YOUR NAME]',
   },
 };
