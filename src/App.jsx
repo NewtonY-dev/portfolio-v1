@@ -1,5 +1,6 @@
 import { Header } from './components/Header';
 import { Marquee } from './components/Marquee';
+import { ProjectsSection } from './components/ProjectsSection';
 import { SectionRow } from './components/SectionRow';
 import { portfolioData } from './data/portfolio';
 
@@ -17,6 +18,10 @@ function App() {
               speed="slow"
             />
           </SectionRow>
+          <ProjectsSection
+            projects={portfolioData.projects}
+            moreLink={portfolioData.moreProjectsLink}
+          />
         </main>
       </div>
     </div>
