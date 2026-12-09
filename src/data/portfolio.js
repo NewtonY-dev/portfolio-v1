@@ -1,6 +1,6 @@
 export const portfolioData = {
   profile: {
-    name: '[YOUR NAME]',
+    name: 'Newton Yetsedaw',
     tagline: '[One line on what you build and what you care about]',
     photoLabel: 'Your photo',
     socialLinks: [
