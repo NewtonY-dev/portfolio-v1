@@ -44,7 +44,7 @@ export function Header({ profile }) {
         {channels.suffix}
       </p>
 
-      <div>
+      <div className="header__resume-wrapper">
         <a
           className="header__resume"
           href={resume.href}

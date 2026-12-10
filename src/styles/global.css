@@ -536,19 +536,25 @@ button:focus-visible {
   }
 
   .header {
-    gap: 32px;
+    display: grid;
+    grid-template-columns: 112px 1fr;
+    gap: 24px;
   }
 
   .header__identity {
-    flex-direction: row;
-    align-items: center;
-    gap: 28px;
-    flex-wrap: wrap;
+    display: contents;
   }
 
   .header__photo {
+    grid-column: 1;
     width: 104px;
     height: 104px;
+    aspect-ratio: 1 / 1;
+    border-radius: 8px;
+  }
+
+  .header__intro {
+    grid-column: 2;
   }
 
   .header__name {
@@ -560,11 +566,18 @@ button:focus-visible {
   }
 
   .social-nav {
+    grid-column: 2;
+    margin-top: 8px;
     gap: 12px 28px;
   }
 
   .header__channels {
+    grid-column: 2;
     max-width: 520px;
+  }
+
+  .header__resume-wrapper {
+    grid-column: 2;
   }
 
   .header__resume {

@@ -1,13 +1,13 @@
 export const portfolioData = {
   profile: {
     name: 'Newton Yetsedaw',
-    tagline: '[One line on what you build and what you care about]',
+    tagline: 'Computer Science graduate and full stack developer who builds finance, business and management systems, and web apps of any size, made to scale as your business grows. Open to full-time roles and freelance projects.',
     photoLabel: 'Your photo',
     socialLinks: [
-      { id: 'github', label: 'GitHub ↗', href: 'https://github.com/NewtonY-dev' },
+      { id: 'github', label: 'GitHub ↗', href: '#' },
       { id: 'x', label: 'X ↗', href: '#' },
       { id: 'linkedin', label: 'LinkedIn ↗', href: '#' },
-      { id: 'email', label: 'Email ↗', href: 'yetsedawn@gmail.com' },
+      { id: 'email', label: 'Email ↗', href: '#' },
       { id: 'telegram', label: 'Telegram ↗', href: '#' },
     ],
     channels: {
@@ -36,7 +36,7 @@ export const portfolioData = {
       id: 'finance-erp',
       title: 'Finance & ERP Management System',
       description:
-        'One system for tracking finances.',
+        'One system for tracking finances and running daily business operations.',
       bullets: [
         'Dashboards for income and expenses',
         'Role-based access for staff',
