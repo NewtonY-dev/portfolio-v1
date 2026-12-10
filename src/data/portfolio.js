@@ -4,10 +4,10 @@ export const portfolioData = {
     tagline: '[One line on what you build and what you care about]',
     photoLabel: 'Your photo',
     socialLinks: [
-      { id: 'github', label: 'GitHub ↗', href: '#' },
+      { id: 'github', label: 'GitHub ↗', href: 'https://github.com/NewtonY-dev' },
       { id: 'x', label: 'X ↗', href: '#' },
       { id: 'linkedin', label: 'LinkedIn ↗', href: '#' },
-      { id: 'email', label: 'Email ↗', href: '#' },
+      { id: 'email', label: 'Email ↗', href: 'yetsedawn@gmail.com' },
       { id: 'telegram', label: 'Telegram ↗', href: '#' },
     ],
     channels: {
@@ -35,12 +35,14 @@ export const portfolioData = {
     {
       id: 'finance-erp',
       title: 'Finance & ERP Management System',
-      sample: false,
       description:
-        '[Two lines on the problem it solves, who uses it and what you built.]',
+        'One system for tracking finances.',
+      bullets: [
+        'Dashboards for income and expenses',
+        'Role-based access for staff',
+      ],
       screenshotLabel: 'Project screenshot',
-      githubHref: '#',
-      githubAriaLabel: 'Finance and ERP source on GitHub',
+      repoUrl: '#',
       stack: [
         { id: 'javascript', label: 'JavaScript' },
         { id: 'react', label: 'React' },
@@ -51,12 +53,14 @@ export const portfolioData = {
     {
       id: 'telegram-expense-bot',
       title: 'Telegram Expense Bot',
-      sample: true,
       description:
-        'A chat bot that logs daily spending from a single message and sends a weekly summary.',
+        'A Telegram bot for tracking daily expenses without opening an app.',
+      bullets: [
+        'Logs spending from one chat message',
+        'Sends a weekly spending summary',
+      ],
       screenshotLabel: 'Project screenshot',
-      githubHref: '#',
-      githubAriaLabel: 'Telegram Expense Bot source on GitHub',
+      repoUrl: '#',
       stack: [
         { id: 'nodejs', label: 'Node.js' },
         { id: 'mysql', label: 'MySQL' },
@@ -66,12 +70,14 @@ export const portfolioData = {
     {
       id: 'team-task-board',
       title: 'Team Task Board',
-      sample: true,
       description:
-        'A drag-and-drop kanban board for small teams, with shared boards and live updates.',
+        'A kanban board for small teams to plan and track work together.',
+      bullets: [
+        'Drag and drop cards between columns',
+        'Shared boards with live updates',
+      ],
       screenshotLabel: 'Project screenshot',
-      githubHref: '#',
-      githubAriaLabel: 'Team Task Board source on GitHub',
+      repoUrl: '#',
       stack: [
         { id: 'react', label: 'React' },
         { id: 'typescript', label: 'TypeScript' },

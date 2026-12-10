@@ -25,6 +25,7 @@ export function Marquee({
   ariaLabel,
   size = 'sm',
   speed = 'default',
+  copies,
 }) {
   const containerRef = useRef(null);
   const firstSetRef = useRef(null);
@@ -32,8 +33,10 @@ export function Marquee({
 
   const large = size === 'lg';
   const trackClass = speed === 'slow' ? 'mt tk' : 'mt';
+  const fixed = copies && copies > 1;
 
   useLayoutEffect(() => {
+    if (fixed) return;
     const container = containerRef.current;
     const firstSet = firstSetRef.current;
     if (!container || !firstSet) return;
@@ -64,28 +67,20 @@ export function Marquee({
       cancelled = true;
       observer.disconnect();
     };
-  }, [items, size]);
+  }, [items, size, fixed]);
 
-  const copies = Array.from({ length: repeatCount }, (_, index) => index);
+  const copyCount = fixed ? copies : repeatCount * 2;
 
   return (
     <div className="mq" role="group" aria-label={ariaLabel} ref={containerRef}>
       <div className={trackClass}>
-        {copies.map((copyIndex) => (
+        {Array.from({ length: copyCount }, (_, copyIndex) => (
           <MarqueeSet
-            key={`a-${copyIndex}`}
+            key={fixed ? `a-${copyIndex}` : copyIndex < repeatCount ? `a-${copyIndex}` : `b-${copyIndex - repeatCount}`}
             items={items}
             large={large}
-            setRef={copyIndex === 0 ? firstSetRef : undefined}
+            setRef={copyIndex === 0 && !fixed ? firstSetRef : undefined}
             ariaHidden={copyIndex > 0}
-          />
-        ))}
-        {copies.map((copyIndex) => (
-          <MarqueeSet
-            key={`b-${copyIndex}`}
-            items={items}
-            large={large}
-            ariaHidden
           />
         ))}
       </div>

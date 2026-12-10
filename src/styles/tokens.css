@@ -10,16 +10,19 @@
   --color-text-muted: #6B6B66;
   --color-accent: #1F4D3A;
   --color-accent-hover: #17392B;
+  --color-rule: color-mix(in srgb, var(--color-text) 16%, transparent);
+  --color-rule-soft: color-mix(in srgb, var(--color-text) 10%, transparent);
 
   /* Typography */
   --font-sans: Inter, system-ui, sans-serif;
   --font-serif: 'Instrument Serif', Georgia, serif;
 
-  /* Radii */
-  --radius-sm: 5px;
+  /* Radii (tight scale: 3 / 4 / 6) */
+  --radius-xs: 3px;
+  --radius-sm: 4px;
   --radius-md: 6px;
-  --radius-lg: 8px;
-  --radius-xl: 10px;
-  --radius-card: 12px;
+  --radius-lg: 6px;
+  --radius-xl: 6px;
+  --radius-card: 3px;
   --radius-full: 50%;
 }
