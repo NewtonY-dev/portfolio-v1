@@ -13,11 +13,14 @@ export function ProjectCard({ project }) {
     stack,
   } = project;
 
+  const isImagePath = screenshotLabel && (screenshotLabel.includes('/') || screenshotLabel.includes('.'));
+  const imageSrc = image || (isImagePath ? screenshotLabel : null);
+
   return (
     <article className="proj">
       <div className="proj__media">
-        {image ? (
-          <img src={image} alt={screenshotLabel} loading="lazy" />
+        {imageSrc ? (
+          <img src={imageSrc} alt={title} loading="lazy" />
         ) : (
           <div className="proj__placeholder">{screenshotLabel}</div>
         )}

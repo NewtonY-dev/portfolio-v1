@@ -96,14 +96,8 @@ button:focus-visible {
 .header__photo {
   width: 88px;
   height: 88px;
-  border-radius: var(--radius-full);
-  border: 1px dashed var(--color-border-strong);
-  background: var(--color-surface);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 13px;
-  color: var(--color-text-muted);
+  border: 1px var(--color-border-strong);
+  object-fit: cover;
   flex-shrink: 0;
 }
 
@@ -376,6 +370,13 @@ button:focus-visible {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  overflow: hidden;
+}
+
+.entry__badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .entry__badge--square {
@@ -550,7 +551,6 @@ button:focus-visible {
     width: 104px;
     height: 104px;
     aspect-ratio: 1 / 1;
-    border-radius: 8px;
   }
 
   .header__intro {
@@ -558,7 +558,7 @@ button:focus-visible {
   }
 
   .header__name {
-    font-size: 56px;
+    font-size: 40px;
   }
 
   .header__tagline {

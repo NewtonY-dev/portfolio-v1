@@ -1,12 +1,13 @@
 import { getDownloadProps, getExternalLinkProps } from '../utils/links';
+import profilePhoto from '../assets/image/profile-photo.png';
 
 export function Header({ profile }) {
-  const { name, tagline, photoLabel, socialLinks, channels, resume } = profile;
+  const { name, tagline, socialLinks, channels, resume } = profile;
 
   return (
     <header className="header">
       <div className="header__identity">
-        <div className="header__photo">{photoLabel}</div>
+        <img className="header__photo" src={profilePhoto} alt={name} />
         <div className="header__intro">
           <h1 className="header__name">{name}</h1>
           <p className="header__tagline">{tagline}</p>
