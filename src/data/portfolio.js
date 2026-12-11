@@ -141,8 +141,8 @@ export const portfolioData = {
       orgHref: 'https://zemenaytech.com/',
       role: 'Full Stack Developer Intern · Jun 2025 – Sep 2025',
       bullets: [
-        '[What you built or owned]',
-        '[A result, tool or skill you picked up]',
+        'Contributed to ongoing development by building React UI components, developing Node.js APIs, and integrating MySQL databases.',
+        'Collaborated with developers and independently handled assigned tasks, translating requirements into working features.',
       ],
     },
   ],
